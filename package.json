@@ -1,0 +1,40 @@
+{
+  "name": "api-bot-integration-starter",
+  "version": "0.1.0",
+  "description": "Zero-dependency Node.js (ESM) starter for API clients, chatbot commands and webhook servers.",
+  "type": "module",
+  "main": "src/index.js",
+  "exports": {
+    ".": "./src/index.js",
+    "./*": "./src/*"
+  },
+  "scripts": {
+    "start": "node examples/mock-api.js",
+    "demo": "node examples/demo.js",
+    "test": "node --test",
+    "test:watch": "node --test --watch"
+  },
+  "engines": {
+    "node": ">=18.17"
+  },
+  "keywords": [
+    "starter",
+    "bot",
+    "api",
+    "webhook",
+    "chatbot",
+    "zero-dependencies",
+    "esm"
+  ],
+  "author": "EruZerion",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/EruZerion/api-bot-integration-starter.git"
+  },
+  "bugs": {
+    "url": "https://github.com/EruZerion/api-bot-integration-starter/issues"
+  },
+  "homepage": "https://github.com/EruZerion/api-bot-integration-starter#readme",
+  "private": false
+}
