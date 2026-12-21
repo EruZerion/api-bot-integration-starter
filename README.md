@@ -2,6 +2,12 @@
 
 A zero-dependency Node.js (ESM) starter for services that speak to an API, answer chat commands and receive signed webhooks. Everything is plain `node:*` modules: no framework, no build step, no `node_modules`.
 
+## 📸 Preview
+
+![Preview](./docs/preview-api-bot-integration-starter.png)
+
+*Keluaran nyata dari `node examples/demo.js` dan `node --test`.*
+
 ## Architecture
 
 ```
