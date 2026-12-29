@@ -53,7 +53,9 @@ pada `tryTake` memunculkan `RangeError`.
 ## Contoh nyata
 
 Skrip berikut memakai jam palsu supaya keluarannya deterministik (jam maju
-setiap kali `sleep` dipanggil):
+setiap kali `sleep` dipanggil). Simpan sebagai file `.mjs` atau jalankan sebagai
+ESM (misalnya `node --input-type=module`) dari root repo, karena contoh memakai
+`await` tingkat atas:
 
 ```js
 import { TokenBucket } from './src/api/rateLimit.js';
