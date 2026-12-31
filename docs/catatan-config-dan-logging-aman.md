@@ -47,6 +47,10 @@ Urutan prioritas: **`process.env` > isi `.env` > default skema**. Objek hasil
 dibekukan (`Object.freeze`), nilai dari file/env selalu string kecuali skema
 punya `coerce`.
 
+Untuk tes atau pemakaian khusus, `loadConfig` menerima opsi
+`{ envFile, env, schema }`: `envFile: null` melewati `.env`, `env` mengganti
+`process.env`, dan `schema` mengganti skema default.
+
 Skema default (`defaultSchema`):
 
 | Kunci | Wajib | Default | Aturan |
@@ -121,7 +125,9 @@ Kunci objek yang cocok dengan pola default `/token|secret|key|password/i`
 diganti `[REDACTED]`, secara rekursif dan aman terhadap siklus:
 
 ```js
-redact({ user: 'u_1', authToken: 'abc', nested: { password: 'p', ok: 1 }, self })
+const obj = { user: 'u_1', authToken: 'abc', nested: { password: 'p', ok: 1 } };
+obj.self = obj;   // siklus: obj.self menunjuk objek itu sendiri
+redact(obj);
 ```
 
 ```text
